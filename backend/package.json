@@ -1,0 +1,31 @@
+{
+  "name": "app",
+  "scripts": {
+    "dev": "bunx wrangler dev",
+    "deploy": "bunx wrangler deploy --minify",
+    "cf-typegen": "bunx wrangler types --env-interface CloudflareBindings",
+    "docker:up": "sudo docker compose up -d",
+    "docker:down": "sudo docker compose down",
+    "docker:clean": "sudo docker compose down -v",
+    "db:push": "drizzle-kit push",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.0",
+    "bcryptjs": "^3.0.2",
+    "better-auth": "^1.2.7",
+    "dotenv": "^16.5.0",
+    "drizzle-orm": "^0.43.0",
+    "hono": "^4.7.7",
+    "nanoid": "^5.1.5",
+    "pg": "^8.15.5"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.14",
+    "drizzle-kit": "^0.31.0",
+    "tsx": "^4.19.3",
+    "wrangler": "^4.24.3"
+  }
+}
